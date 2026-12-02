@@ -12,9 +12,11 @@ Två delar:
   eller försvinner. Hämtningen måste köras hemifrån: sajtens brandvägg spärrar
   GitHubs servrar ("Request Rejected").
 - **GitHub påminner** (`.github/workflows/paminnelser.yml`, två gånger om dagen).
-  Den läser `state.json` och skickar en notis kvällen före varje tömning (kl. 19)
-  med hur kärlet ska stå. Den fungerar även när Macen är avstängd, och skickar en
-  notis om schemat inte har hämtats på tre dagar.
+  Den läser `state.json` och skickar två notiser per tömning med hur kärlet ska
+  stå: kvällen före (kl. 19) och på morgonen samma dag (kl. 07.30). Båda
+  schemaläggs i ntfy redan dagen före, så de kommer på minuten även om GitHubs
+  körning är sen. Den fungerar även när Macen är avstängd, och skickar en notis om
+  schemat inte har hämtats på tre dagar.
 
 Kalendern innehåller de publicerade datumen (i dag till årsskiftet) och därefter
 preliminära datum, märkta "(prel.)", framräknade från tömningsregeln upp till fyra
@@ -50,8 +52,9 @@ SOPHAMTNING_ADRESS="Storgatan 1"
 NTFY_TOPIC="sopor-..."
 ```
 
-På GitHub: secret `NTFY_TOPIC`, och valfritt variabeln `PAMINNELSE_KL` (standard
-`19:00`). Påminnelsekörningen kan också startas för hand under Actions.
+På GitHub: secret `NTFY_TOPIC`, och valfritt variablerna `PAMINNELSE_KL` (kvällen
+före, standard `19:00`) och `MORGON_KL` (tömningsdagen, standard `07:30`, `av`
+stänger av den). Påminnelsekörningen kan också startas för hand under Actions.
 
 ## Installera på Macen
 
@@ -89,9 +92,10 @@ låtsas att det är ett annat datum. Utan `--hamta` eller `--paminn` körs båda
   udda ISO-vecka, så när ett år har vecka 53 (som 2026) blir det två udda veckor i
   rad. Om Nacka i stället räknar varannan vecka rakt igenom blir de preliminära
   januaridatumen fel tills schemat publiceras; då kommer en notis.
-- GitHubs schemalagda körningar kan bli försenade. Påminnelsen schemaläggs därför i
-  ntfy till kl. 19, så den kommer i tid så länge någon körning hinner före dess.
-- En ändring som Macen hittar efter att kvällens påminnelse redan schemalagts
-  stoppar inte den påminnelsen, men ändringsnotisen kommer ändå.
+- GitHubs schemalagda körningar kan bli försenade. Påminnelserna schemaläggs därför
+  i ntfy, så de kommer i tid så länge någon körning hinner före. Missas
+  morgonpåminnelsen helt skickas den i efterhand fram till kl. 10, sedan inte alls.
+- En ändring som Macen hittar efter att påminnelserna redan schemalagts stoppar
+  inte dem, men ändringsnotisen kommer ändå.
 - Enbostadshus har behovstömning: kärlet töms bara om det står ute med rätt sida mot
   vägen. Placeringen står i varje påminnelse och kalenderhändelse.

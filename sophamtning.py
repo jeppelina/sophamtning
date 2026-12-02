@@ -7,8 +7,9 @@ Två delar, som kan köras var för sig:
             (futureweb.nvoa.se), skriver state.json och sophamtning.ics och
             skickar notis när schemat ändras eller hämtningen slutar fungera.
             Körs på Macen (mac/kor.sh), eftersom sajten spärrar molnservrar.
-  --paminn  Skickar påminnelsen kvällen före utifrån state.json och larmar om
-            schemat inte har hämtats på några dagar. Skriver paminda.json.
+  --paminn  Skickar påminnelserna kvällen före och på tömningsdagens morgon
+            utifrån state.json och larmar om schemat inte har hämtats på
+            några dagar. Skriver paminda.json.
             Körs av GitHub (.github/workflows/paminnelser.yml).
 
 Utan flagga körs båda.
@@ -18,6 +19,7 @@ Miljövariabler:
   NTFY_TOPIC          ntfy-ämnet som notiserna skickas till (utan det: inga notiser)
   NTFY_SERVER         standard https://ntfy.sh
   PAMINNELSE_KL       klockslag för påminnelsen kvällen före, standard 19:00
+  MORGON_KL           klockslag för påminnelsen på tömningsdagen, standard 07:30 ("av" stänger av)
 
 Adressen skrivs aldrig ut i loggen eller i filerna, eftersom repot är publikt.
 """
@@ -50,6 +52,7 @@ PROGNOS_DAGAR = 120     # så långt fram förutses datum enligt tömningsregeln
 BEHALL_PASSERADE = 60   # dagar som passerade tömningar ligger kvar i kalendern
 LARM_EFTER_FEL = 4      # notis efter så många misslyckade hämtningar i rad (två per dag)
 INAKTUELL_DAGAR = 3    # notis om schemat inte har hämtats på så många dagar
+SENAST_MORGON = dt.time(10, 0)  # en missad morgonpåminnelse skickas i efterhand fram hit
 
 WEEKDAYS = {"måndag": 0, "tisdag": 1, "onsdag": 2, "torsdag": 3, "fredag": 4, "lördag": 5, "söndag": 6}
 SV_DAY = ["mån", "tis", "ons", "tor", "fre", "lör", "sön"]
@@ -329,20 +332,48 @@ def placement_text(b: dict) -> str:
     return f"ställ ut kärlet med {lc_first(b['placering'])}." if b.get("placering") else "ställ ut kärlet."
 
 
-def reminder(bins: dict, today: dt.date, now: dt.datetime, kl: dt.time):
-    """(rubrik, text, skickas_kl) för tömningar i morgon, eller None."""
-    tomorrow = today + dt.timedelta(1)
+def pickup_lines(bins: dict, day: dt.date) -> list[str]:
     lines = []
     for wt, b in sorted(bins.items()):
-        if tomorrow in b["datum"]:
+        if day in b["datum"]:
             lines.append(f"{wt}: {placement_text(b)}")
-        elif tomorrow in b["prognos"]:
+        elif day in b["prognos"]:
             lines.append(f"{wt}: {placement_text(b)} (Preliminärt datum.)")
-    if not lines:
-        return None
-    at = dt.datetime.combine(today, kl, TZ)
-    return (f"Sophämtning i morgon, {fmt_date(tomorrow, today)}", "\n".join(lines),
-            at if now < at - dt.timedelta(minutes=1) else None)
+    return lines
+
+
+def reminders(bins: dict, today: dt.date, now: dt.datetime, kl: dt.time,
+              morning_kl: dt.time | None) -> list[tuple[str, str, str, dt.datetime | None]]:
+    """Påminnelser att skicka eller schemalägga nu: (nyckel, rubrik, text, skickas_kl).
+    skickas_kl None betyder direkt.
+
+    Kvällen före: schemaläggs till kl, eller skickas direkt om kl redan har passerat.
+    Morgonen samma dag: schemaläggs till morning_kl redan dagen före, eftersom GitHubs
+    morgonkörning kan komma efter morning_kl. En missad morgonpåminnelse skickas i
+    efterhand bara fram till SENAST_MORGON.
+    """
+    out = []
+    tomorrow = today + dt.timedelta(1)
+    lines = pickup_lines(bins, tomorrow)
+    if lines:
+        at = dt.datetime.combine(today, kl, TZ)
+        out.append((tomorrow.isoformat(), f"Sophämtning i morgon, {fmt_date(tomorrow, today)}",
+                    "\n".join(lines), at if now < at - dt.timedelta(minutes=1) else None))
+    if morning_kl is not None:
+        for day in (today, tomorrow):
+            lines = pickup_lines(bins, day)
+            if not lines:
+                continue
+            at = dt.datetime.combine(day, morning_kl, TZ)
+            if now < at - dt.timedelta(minutes=1):
+                when = at
+            elif day == today and now.time() < SENAST_MORGON:
+                when = None
+            else:
+                continue
+            out.append((f"{day.isoformat()} morgon", f"Sophämtning i dag, {fmt_date(day, today)}",
+                        "\n".join(lines), when))
+    return out
 
 
 def next_pickups(bins: dict, today: dt.date) -> str:
@@ -533,8 +564,9 @@ def run_fetch(args, today: dt.date, kl: dt.time, send) -> int:
     return 1 if state["fel_i_rad"] >= LARM_EFTER_FEL else 0
 
 
-def run_remind(args, today: dt.date, now: dt.datetime, kl: dt.time, send) -> int:
-    """Påminnelse kvällen före utifrån sparat schema, och larm om schemat är gammalt.
+def run_remind(args, today: dt.date, now: dt.datetime, kl: dt.time,
+               morning_kl: dt.time | None, send) -> int:
+    """Påminnelser kvällen före och på morgonen utifrån sparat schema, och larm om schemat är gammalt.
     Behöver ingen adress och ingen kontakt med sajten."""
     state = load_state()
     bins = state.get("karl", {})
@@ -555,17 +587,17 @@ def run_remind(args, today: dt.date, now: dt.datetime, kl: dt.time, send) -> int
                 log["inaktuell_larm"] = hamtat
 
     reminded = [d for d in log.get("paminda", [])
-                if dt.date.fromisoformat(d) >= today - dt.timedelta(30)]
-    r = reminder(bins, today, now, kl)
-    key = (today + dt.timedelta(1)).isoformat()
-    if r and key not in reminded:
-        title, message, at = r
+                if dt.date.fromisoformat(d[:10]) >= today - dt.timedelta(30)]
+    due = reminders(bins, today, now, kl, morning_kl)
+    for key, title, message, at in due:
+        if key in reminded:
+            continue
         if send(title, message, at=at):
             reminded.append(key)
         else:
             ok = False
-    elif not r:
-        print("Ingen tömning i morgon.")
+    if not due:
+        print("Ingen påminnelse att skicka nu.")
     log["paminda"] = sorted(reminded)
     if not args.torrkorning:
         PAMINDA_FILE.write_text(json.dumps(log, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -581,7 +613,9 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--torrkorning", action="store_true", help="skicka inga notiser och skriv inga filer")
     args = ap.parse_args(argv)
 
-    kl = dt.time.fromisoformat(os.environ.get("PAMINNELSE_KL", "19:00"))
+    kl = dt.time.fromisoformat(os.environ.get("PAMINNELSE_KL") or "19:00")
+    morning = os.environ.get("MORGON_KL", "07:30").strip()
+    morning_kl = dt.time.fromisoformat(morning) if morning and morning != "av" else None
     now = dt.datetime.now(TZ)
     today = args.idag or now.date()
     if args.idag:
@@ -601,7 +635,7 @@ def main(argv: list[str] | None = None) -> int:
         if code == 2 or (code == 1 and not STATE_FILE.exists()):
             return code
     if not args.hamta:
-        code = max(code, run_remind(args, today, now, kl, send))
+        code = max(code, run_remind(args, today, now, kl, morning_kl, send))
     return code
 
 

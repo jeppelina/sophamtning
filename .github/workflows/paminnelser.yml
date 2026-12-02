@@ -1,6 +1,6 @@
 name: Påminnelser
 
-# Skickar påminnelsen kvällen före utifrån state.json, som Macen hämtar och
+# Skickar påminnelserna kvällen före och på tömningsdagens morgon utifrån state.json, som Macen hämtar och
 # pushar (mac/kor.sh). Sajten spärrar molnservrar, så här hämtas inget.
 
 on:
@@ -26,10 +26,11 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Påminnelse kvällen före, larm om schemat är gammalt
+      - name: Påminnelser, larm om schemat är gammalt
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           PAMINNELSE_KL: ${{ vars.PAMINNELSE_KL || '19:00' }}
+          MORGON_KL: ${{ vars.MORGON_KL || '07:30' }}
         run: python sophamtning.py --paminn
 
       - name: Spara vilka påminnelser som har skickats

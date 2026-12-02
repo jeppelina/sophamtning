@@ -146,21 +146,39 @@ class Reminders(unittest.TestCase):
     def setUp(self):
         self.bins = s.build_bins(SERVICES, s.parse_pdf_text(PDF_TEXT, WT), {}, D(2026, 11, 26))
 
-    def test_evening_before(self):
-        today = D(2026, 12, 1)
-        now = dt.datetime(2026, 12, 1, 15, 0, tzinfo=s.TZ)
-        title, msg, at = s.reminder(self.bins, today, now, dt.time(19))
+    def due(self, today, hh, mm=0, morning=dt.time(7, 30)):
+        now = dt.datetime.combine(today, dt.time(hh, mm), s.TZ)
+        return {key: (title, msg, at) for key, title, msg, at
+                in s.reminders(self.bins, today, now, dt.time(19), morning)}
+
+    def test_day_before_schedules_evening_and_morning(self):
+        due = self.due(D(2026, 12, 1), 15)
+        self.assertEqual(set(due), {"2026-12-02", "2026-12-02 morgon"})
+        title, msg, at = due["2026-12-02"]
         self.assertEqual(title, "Sophämtning i morgon, ons 2 dec")
         self.assertEqual(msg, "Mat/Rest: ställ ut kärlet med handtag och hjul vänt mot fastighet.")
         self.assertEqual(at, dt.datetime(2026, 12, 1, 19, 0, tzinfo=s.TZ))
+        title, msg, at = due["2026-12-02 morgon"]
+        self.assertEqual(title, "Sophämtning i dag, ons 2 dec")
+        self.assertEqual(msg, "Mat/Rest: ställ ut kärlet med handtag och hjul vänt mot fastighet.")
+        self.assertEqual(at, dt.datetime(2026, 12, 2, 7, 30, tzinfo=s.TZ))
 
-    def test_late_run_sends_immediately(self):
-        now = dt.datetime(2026, 12, 1, 20, 30, tzinfo=s.TZ)
-        self.assertIsNone(s.reminder(self.bins, D(2026, 12, 1), now, dt.time(19))[2])
+    def test_late_evening_run(self):
+        due = self.due(D(2026, 12, 1), 20, 30)
+        self.assertIsNone(due["2026-12-02"][2])  # direkt
+        self.assertEqual(due["2026-12-02 morgon"][2], dt.datetime(2026, 12, 2, 7, 30, tzinfo=s.TZ))
 
-    def test_no_pickup_tomorrow(self):
-        now = dt.datetime(2026, 12, 2, 15, 0, tzinfo=s.TZ)
-        self.assertIsNone(s.reminder(self.bins, D(2026, 12, 2), now, dt.time(19)))
+    def test_missed_morning_is_sent_late_only_until_ten(self):
+        self.assertEqual(self.due(D(2026, 12, 2), 7, 0)["2026-12-02 morgon"][2],
+                         dt.datetime(2026, 12, 2, 7, 30, tzinfo=s.TZ))
+        self.assertIsNone(self.due(D(2026, 12, 2), 8, 17)["2026-12-02 morgon"][2])
+        self.assertEqual(self.due(D(2026, 12, 2), 11, 19), {})
+
+    def test_morning_can_be_turned_off(self):
+        self.assertEqual(set(self.due(D(2026, 12, 1), 15, morning=None)), {"2026-12-02"})
+
+    def test_no_pickup(self):
+        self.assertEqual(self.due(D(2026, 12, 3), 15), {})
 
 
 class Calendar(unittest.TestCase):
@@ -222,7 +240,7 @@ class EndToEnd(unittest.TestCase):
         self.assertEqual(sent, [])
 
         _, sent = self.run_day(D(2026, 12, 1))
-        self.assertEqual([t for t, *_ in sent], ["Sophämtning i morgon, ons 2 dec"])
+        self.assertEqual([t for t, *_ in sent], ["Sophämtning i morgon, ons 2 dec", "Sophämtning i dag, ons 2 dec"])
         _, sent = self.run_day(D(2026, 12, 1))  # andra körningen samma dag
         self.assertEqual(sent, [])
 
@@ -254,8 +272,9 @@ class EndToEnd(unittest.TestCase):
         with mock.patch.object(s, "fetch", side_effect=AssertionError("ska inte hämta")):
             code, sent = self.run_day(D(2026, 12, 1), flags=["--paminn"], env={})
         self.assertEqual(code, 0)
-        self.assertEqual([t for t, *_ in sent], ["Sophämtning i morgon, ons 2 dec"])
-        self.assertEqual(json.loads(s.PAMINDA_FILE.read_text())["paminda"], ["2026-12-02"])
+        self.assertEqual([t for t, *_ in sent], ["Sophämtning i morgon, ons 2 dec", "Sophämtning i dag, ons 2 dec"])
+        self.assertEqual(json.loads(s.PAMINDA_FILE.read_text())["paminda"],
+                         ["2026-12-02", "2026-12-02 morgon"])
 
     def test_stale_schedule_alerts_once_and_keeps_reminding(self):
         self.run_day(D(2026, 11, 26), flags=["--hamta"])
@@ -264,7 +283,14 @@ class EndToEnd(unittest.TestCase):
             _, sent = self.run_day(day, flags=["--paminn"], env={})
             titles += [t for t, *_ in sent]
         self.assertEqual(titles, ["Sophämtning: schemat har inte uppdaterats",
-                                  "Sophämtning i morgon, ons 2 dec"])
+                                  "Sophämtning i morgon, ons 2 dec", "Sophämtning i dag, ons 2 dec"])
+
+    def test_old_reminder_log_is_respected(self):
+        # paminda.json från före morgonpåminnelsen: kvällen är redan skickad.
+        self.run_day(D(2026, 12, 1), flags=["--hamta"])
+        s.PAMINDA_FILE.write_text('{"paminda": ["2026-12-02"]}')
+        _, sent = self.run_day(D(2026, 12, 1), flags=["--paminn"], env={})
+        self.assertEqual([t for t, *_ in sent], ["Sophämtning i dag, ons 2 dec"])
 
 
 if __name__ == "__main__":
