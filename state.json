@@ -1,6 +1,6 @@
 {
   "hamtat": "2026-12-06",
-  "fel_i_rad": 0,
+  "fel_i_rad": 1,
   "karl": {
     "Glas OF/FG": {
       "regel": "Glas, Vecka 9 Torsdag",
@@ -54,5 +54,6 @@
         "2027-03-24"
       ]
     }
-  }
+  },
+  "fel_sedan": "2026-12-07"
 }
