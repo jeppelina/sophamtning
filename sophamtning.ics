@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:20261126-glas-of-fg@sophamtning
-DTSTAMP:20261221T054508Z
+DTSTAMP:20261221T124508Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:Sophämtning: Glas OF/FG
@@ -26,7 +26,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261202-mat-rest@sophamtning
-DTSTAMP:20261221T054508Z
+DTSTAMP:20261221T124508Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Sophämtning: Mat/Rest
@@ -43,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261209-plast-papper@sophamtning
-DTSTAMP:20261221T054508Z
+DTSTAMP:20261221T124508Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Sophämtning: Plast/Papper
@@ -60,7 +60,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261216-mat-rest@sophamtning
-DTSTAMP:20261221T054508Z
+DTSTAMP:20261221T124508Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Sophämtning: Mat/Rest
@@ -77,7 +77,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223-plast-papper@sophamtning
-DTSTAMP:20261221T054508Z
+DTSTAMP:20261221T124508Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Sophämtning: Plast/Papper
@@ -94,7 +94,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261230-mat-rest@sophamtning
-DTSTAMP:20261221T054508Z
+DTSTAMP:20261221T124508Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Sophämtning: Mat/Rest
@@ -110,160 +110,144 @@ TRIGGER:-PT5H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20270106-mat-rest@sophamtning
-DTSTAMP:20261221T054508Z
+UID:20270106-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:Sophämtning: Mat/Rest (prel.)
-DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
- jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.\nPreliminärt
-  datum\, framräknat från tömningsregeln. Ersätts när Nacka vatten och
-  avfall publicerar schemat.
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
 URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
  ningsdag/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Sophämtning: Mat/Rest (prel.)
+DESCRIPTION:Sophämtning: Plast/Papper
 TRIGGER:-PT5H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20270113-plast-papper@sophamtning
-DTSTAMP:20261221T054508Z
+UID:20270113-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:Sophämtning: Plast/Papper (prel.)
-DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
- jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.\nPreliminärt datu
- m\, framräknat från tömningsregeln. Ersätts när Nacka vatten och avfa
- ll publicerar schemat.
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
 URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
  ningsdag/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Sophämtning: Plast/Papper (prel.)
+DESCRIPTION:Sophämtning: Mat/Rest
 TRIGGER:-PT5H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20270120-mat-rest@sophamtning
-DTSTAMP:20261221T054508Z
+UID:20270120-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-SUMMARY:Sophämtning: Mat/Rest (prel.)
-DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
- jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.\nPreliminärt
-  datum\, framräknat från tömningsregeln. Ersätts när Nacka vatten och
-  avfall publicerar schemat.
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
 URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
  ningsdag/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Sophämtning: Mat/Rest (prel.)
+DESCRIPTION:Sophämtning: Plast/Papper
 TRIGGER:-PT5H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20270127-plast-papper@sophamtning
-DTSTAMP:20261221T054508Z
+UID:20270127-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-SUMMARY:Sophämtning: Plast/Papper (prel.)
-DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
- jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.\nPreliminärt datu
- m\, framräknat från tömningsregeln. Ersätts när Nacka vatten och avfa
- ll publicerar schemat.
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
 URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
  ningsdag/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Sophämtning: Plast/Papper (prel.)
+DESCRIPTION:Sophämtning: Mat/Rest
 TRIGGER:-PT5H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20270203-mat-rest@sophamtning
-DTSTAMP:20261221T054508Z
+UID:20270203-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-SUMMARY:Sophämtning: Mat/Rest (prel.)
-DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
- jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.\nPreliminärt
-  datum\, framräknat från tömningsregeln. Ersätts när Nacka vatten och
-  avfall publicerar schemat.
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
 URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
  ningsdag/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Sophämtning: Mat/Rest (prel.)
+DESCRIPTION:Sophämtning: Plast/Papper
 TRIGGER:-PT5H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20270210-plast-papper@sophamtning
-DTSTAMP:20261221T054508Z
+UID:20270210-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:Sophämtning: Plast/Papper (prel.)
-DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
- jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.\nPreliminärt datu
- m\, framräknat från tömningsregeln. Ersätts när Nacka vatten och avfa
- ll publicerar schemat.
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
 URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
  ningsdag/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Sophämtning: Plast/Papper (prel.)
+DESCRIPTION:Sophämtning: Mat/Rest
 TRIGGER:-PT5H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20270217-mat-rest@sophamtning
-DTSTAMP:20261221T054508Z
+UID:20270217-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-SUMMARY:Sophämtning: Mat/Rest (prel.)
-DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
- jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.\nPreliminärt
-  datum\, framräknat från tömningsregeln. Ersätts när Nacka vatten och
-  avfall publicerar schemat.
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
 URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
  ningsdag/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Sophämtning: Mat/Rest (prel.)
+DESCRIPTION:Sophämtning: Plast/Papper
 TRIGGER:-PT5H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20270224-plast-papper@sophamtning
-DTSTAMP:20261221T054508Z
+UID:20270224-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:Sophämtning: Plast/Papper (prel.)
-DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
- jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.\nPreliminärt datu
- m\, framräknat från tömningsregeln. Ersätts när Nacka vatten och avfa
- ll publicerar schemat.
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
 URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
  ningsdag/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Sophämtning: Plast/Papper (prel.)
+DESCRIPTION:Sophämtning: Mat/Rest
 TRIGGER:-PT5H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20270225-glas-of-fg@sophamtning
-DTSTAMP:20261221T054508Z
+DTSTAMP:20261221T124508Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Sophämtning: Glas OF/FG
@@ -279,135 +263,767 @@ TRIGGER:-PT5H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20270303-mat-rest@sophamtning
-DTSTAMP:20261221T054508Z
+UID:20270303-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:Sophämtning: Mat/Rest (prel.)
-DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
- jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.\nPreliminärt
-  datum\, framräknat från tömningsregeln. Ersätts när Nacka vatten och
-  avfall publicerar schemat.
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
 URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
  ningsdag/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Sophämtning: Mat/Rest (prel.)
+DESCRIPTION:Sophämtning: Plast/Papper
 TRIGGER:-PT5H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20270310-plast-papper@sophamtning
-DTSTAMP:20261221T054508Z
+UID:20270310-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
-SUMMARY:Sophämtning: Plast/Papper (prel.)
-DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
- jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.\nPreliminärt datu
- m\, framräknat från tömningsregeln. Ersätts när Nacka vatten och avfa
- ll publicerar schemat.
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
 URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
  ningsdag/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Sophämtning: Plast/Papper (prel.)
+DESCRIPTION:Sophämtning: Mat/Rest
 TRIGGER:-PT5H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20270317-mat-rest@sophamtning
-DTSTAMP:20261221T054508Z
+UID:20270317-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
-SUMMARY:Sophämtning: Mat/Rest (prel.)
-DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
- jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.\nPreliminärt
-  datum\, framräknat från tömningsregeln. Ersätts när Nacka vatten och
-  avfall publicerar schemat.
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
 URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
  ningsdag/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Sophämtning: Mat/Rest (prel.)
+DESCRIPTION:Sophämtning: Plast/Papper
 TRIGGER:-PT5H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20270324-plast-papper@sophamtning
-DTSTAMP:20261221T054508Z
+UID:20270324-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-SUMMARY:Sophämtning: Plast/Papper (prel.)
-DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
- jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.\nPreliminärt datu
- m\, framräknat från tömningsregeln. Ersätts när Nacka vatten och avfa
- ll publicerar schemat.
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
 URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
  ningsdag/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Sophämtning: Plast/Papper (prel.)
+DESCRIPTION:Sophämtning: Mat/Rest
 TRIGGER:-PT5H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20270331-mat-rest@sophamtning
-DTSTAMP:20261221T054508Z
+UID:20270331-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
-SUMMARY:Sophämtning: Mat/Rest (prel.)
-DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
- jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.\nPreliminärt
-  datum\, framräknat från tömningsregeln. Ersätts när Nacka vatten och
-  avfall publicerar schemat.
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
 URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
  ningsdag/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Sophämtning: Mat/Rest (prel.)
+DESCRIPTION:Sophämtning: Plast/Papper
 TRIGGER:-PT5H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20270407-plast-papper@sophamtning
-DTSTAMP:20261221T054508Z
+UID:20270407-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
-SUMMARY:Sophämtning: Plast/Papper (prel.)
-DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
- jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.\nPreliminärt datu
- m\, framräknat från tömningsregeln. Ersätts när Nacka vatten och avfa
- ll publicerar schemat.
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
 URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
  ningsdag/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Sophämtning: Plast/Papper (prel.)
+DESCRIPTION:Sophämtning: Mat/Rest
 TRIGGER:-PT5H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20270414-mat-rest@sophamtning
-DTSTAMP:20261221T054508Z
+UID:20270414-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
-SUMMARY:Sophämtning: Mat/Rest (prel.)
-DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
- jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.\nPreliminärt
-  datum\, framräknat från tömningsregeln. Ersätts när Nacka vatten och
-  avfall publicerar schemat.
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
 URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
  ningsdag/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Sophämtning: Mat/Rest (prel.)
+DESCRIPTION:Sophämtning: Plast/Papper
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270421-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Mat/Rest
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270428-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Plast/Papper
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270505-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Mat/Rest
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270512-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Plast/Papper
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270519-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Mat/Rest
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270526-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Plast/Papper
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270527-glas-of-fg@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Sophämtning: Glas OF/FG
+DESCRIPTION:1 st 140 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Glas\, Vecka 9 Torsdag.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Glas OF/FG
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270602-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Mat/Rest
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270609-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Plast/Papper
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270616-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Mat/Rest
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270623-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Plast/Papper
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Mat/Rest
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270707-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Plast/Papper
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Mat/Rest
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270721-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Plast/Papper
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270728-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Mat/Rest
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270804-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Plast/Papper
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270811-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Mat/Rest
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270818-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Plast/Papper
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270825-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Mat/Rest
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270826-glas-of-fg@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Sophämtning: Glas OF/FG
+DESCRIPTION:1 st 140 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Glas\, Vecka 9 Torsdag.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Glas OF/FG
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270901-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Plast/Papper
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270908-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Mat/Rest
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270915-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Plast/Papper
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270922-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Mat/Rest
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270929-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Plast/Papper
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271006-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Mat/Rest
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271013-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Plast/Papper
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271020-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Mat/Rest
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271027-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Plast/Papper
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271103-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Mat/Rest
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Plast/Papper
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271117-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Mat/Rest
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Plast/Papper
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271125-glas-of-fg@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Sophämtning: Glas OF/FG
+DESCRIPTION:1 st 140 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Glas\, Vecka 9 Torsdag.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Glas OF/FG
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271201-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Mat/Rest
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271208-plast-papper@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Sophämtning: Plast/Papper
+DESCRIPTION:1 st 370 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul ut mot vägen.\nTömningsregel: Onsdag jämn vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Plast/Papper
+TRIGGER:-PT5H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271215-mat-rest@sophamtning
+DTSTAMP:20261221T124508Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Sophämtning: Mat/Rest
+DESCRIPTION:1 st 240 L tvåfackskärl.\nStäll ut kärlet med handtag och h
+ jul vänt mot fastighet.\nTömningsregel: Onsdag udda vecka.
+URL:https://www.nacka.se/nackavattenavfall/avfall/sophamtning/matavfall/tom
+ ningsdag/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sophämtning: Mat/Rest
 TRIGGER:-PT5H
 END:VALARM
 END:VEVENT
