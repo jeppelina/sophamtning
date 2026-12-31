@@ -1,6 +1,6 @@
 {
-  "hamtat": "2026-12-30",
-  "fel_i_rad": 1,
+  "hamtat": "2026-12-31",
+  "fel_i_rad": 0,
   "karl": {
     "Glas OF/FG": {
       "regel": "Glas Torsdag, Vecka 8, 21, 34, 47",
@@ -50,7 +50,8 @@
         "2027-11-03",
         "2027-11-17",
         "2027-12-01",
-        "2027-12-15"
+        "2027-12-15",
+        "2027-12-29"
       ],
       "regel_ok": false,
       "prognos": []
@@ -93,6 +94,5 @@
       "regel_ok": false,
       "prognos": []
     }
-  },
-  "fel_sedan": "2026-12-30"
+  }
 }
